@@ -1,0 +1,17 @@
+server:
+  port: 9102
+
+spring:
+  application:
+    name: GATEWAY-SERVICE
+  cloud:
+    gateway:
+      server:
+        web-flux:
+          discovery:
+            locator:
+              enabled: true
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
